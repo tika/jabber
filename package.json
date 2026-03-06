@@ -11,7 +11,7 @@
   "dependencies": {
     "@ricky0123/vad-react": "^0.0.28",
     "lucide-react": "^0.469.0",
-    "next": "14.2.13",
+    "next": "14.2.35",
     "openai": "^4.76.3",
     "react": "^18",
     "react-dom": "^18",
